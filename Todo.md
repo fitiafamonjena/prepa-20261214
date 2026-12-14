@@ -129,11 +129,11 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Routes définies et documentées | | À faire | |
-| [ ] | Page liste journalière motos / livreurs (requête 1) | | À faire | |
-| [ ] | Pages bénéfice par moto et bénéfice par jour (requêtes 2 et 3) | | À faire | |
-| [ ] | Page des tournées les plus rentables par jour (requête 4) | | À faire | |
-| [ ] | Pages pannes : saisie, motos disponibles, taux de pannes | | À faire | |
+| [x ] | Routes définies et documentées |toky | À faire | |
+| [ x] | Page liste journalière motos / livreurs (requête 1) |toky | À faire | |
+| [ x] | Pages bénéfice par moto et bénéfice par jour (requêtes 2 et 3) | fitia| À faire | |
+| [x ] | Page des tournées les plus rentables par jour (requête 4) |fitia | À faire | |
+| [ x] | Pages pannes : saisie, motos disponibles, taux de pannes | fitia| À faire | |
 | [ ] | Page salaire journalier et page de paramétrage des pourcentages | | À faire | |
 | [ ] | Navigation entre les pages (menu) | | À faire | |
 
