@@ -36,7 +36,7 @@
 | 4. Requêtes : bénéfices et rentabilité |6 / 6 |
 | 5. Pannes et disponibilité | 5/ 5 |
 | 6. Salaire des livreurs | 5/ 7 |
-| 7. Application web (Flight MVC) | / 7 |
+| 7. Application web (Flight MVC) | 5/ 7 |
 | 8. Finalisation | / 5 |
 
 ---
@@ -141,9 +141,9 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Application testée de bout en bout avec le jeu de données | | À faire | |
-| [ ] | Dépôt propre : `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, `README.md` | | À faire | |
-| [ ] | `README.md` : installation, identifiants de test, répartition du travail | | À faire | |
+| [ x] | Application testée de bout en bout avec le jeu de données | fitia| À faire | |
+| [ x] | Dépôt propre : `create_tables.sql`, `insert_data.sql`, `requetes.sql`, schéma, `README.md` |fitia | À faire | |
+| [ x] | `README.md` : installation, identifiants de test, répartition du travail | | À faire | |
 | [ ] | Dernier commit poussé avant l'heure limite | | À faire | |
 | [ ] | Les deux membres du binôme sont capables d'expliquer toutes les requêtes | | À faire | |
 
