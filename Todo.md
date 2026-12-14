@@ -29,13 +29,13 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
-| 3. Saisie des tournées | / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
-| 5. Pannes et disponibilité | / 5 |
-| 6. Salaire des livreurs | / 7 |
+| 0. Préparation | 6/ 6 |
+| 1. Conception de la base | 8/ 8 |
+| 2. Jeu de données de test | 6/ 6 |
+| 3. Saisie des tournées | 5/ 5 |
+| 4. Requêtes : bénéfices et rentabilité |6 / 6 |
+| 5. Pannes et disponibilité | 5/ 5 |
+| 6. Salaire des livreurs | 5/ 7 |
 | 7. Application web (Flight MVC) | / 7 |
 | 8. Finalisation | / 5 |
 
@@ -105,21 +105,21 @@ Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dan
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Saisie d'une période de panne pour une moto | | À faire | |
-| [ ] | 1. Motos disponibles à une date donnée (non en panne à cette date) | | À faire | |
-| [ ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) | | À faire | |
-| [ ] | Cas testé : panne à cheval sur deux mois | | À faire | |
-| [ ] | Résultats vérifiés à la main sur un exemple | | À faire | |
+| [x ] | Saisie d'une période de panne pour une moto |fitia | À faire | |
+| [ x] | 1. Motos disponibles à une date donnée (non en panne à cette date) |fitia | À faire | |
+| [x ] | 2. Taux de pannes par mois et par moto, en pourcentage (base : 25 jours de travail par mois) |fitia | À faire | |
+| [x ] | Cas testé : panne à cheval sur deux mois | toky| À faire | |
+| [x ] | Résultats vérifiés à la main sur un exemple |toky | À faire | |
 
 ## 6. Salaire des livreurs
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Saisie du versement minimum par moto | | À faire | |
-| [ ] | Versement du jour = total des recettes de la moto pour la journée | | À faire | |
-| [ ] | Règle : 25 % du versement si versement ≥ minimum | | À faire | |
-| [ ] | Règle : 8 % du versement si versement < minimum | | À faire | |
-| [ ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | | À faire | |
+| [x ] | Saisie du versement minimum par moto |toky | À faire | |
+| [ x] | Versement du jour = total des recettes de la moto pour la journée | toky| À faire | |
+| [x ] | Règle : 25 % du versement si versement ≥ minimum | fitia| À faire | |
+| [x ] | Règle : 8 % du versement si versement < minimum |fitia | À faire | |
+| [x ] | Pourcentages (25 % et 8 %) modifiables depuis l'application | fitia| À faire | |
 | [ ] | Affichage du salaire journalier de chaque livreur | | À faire | |
 | [ ] | Vérification : après modification des pourcentages, les anciens salaires restent inchangés | | À faire | |
 
